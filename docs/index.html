@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shark24 — Терминальный поиск</title>
+    <style>
+        /* Сброс отступов и базовые настройки */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            background-color: #121212; /* Тёмный фон */
+            color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        /* Главный заголовок */
+        h1 {
+            font-size: 5rem;
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Описание */
+        p {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #a0a0a0;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        /* Контейнер для кнопок */
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* Стиль плашек */
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: #ffffff;
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            min-width: 200px;
+        }
+
+        /* Эффект при наведении */
+        .btn:hover {
+            background-color: #2d2d2d;
+            border-color: #00d2ff;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 210, 255, 0.2);
+        }
+
+        /* Иконки для кнопок (можно убрать, если не нужны) */
+        .btn-repo::before { content: '📁 '; }
+        .btn-author::before { content: '👨‍💻 '; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Shark24</h1>
+        <p>Быстрый и минималистичный поисковик по коду для терминала. Создан для инженеров, которые ценят скорость и простоту.</p>
+        
+        <div class="buttons">
+            <!-- Кнопка на репозиторий -->
+            <a href="https://github.com/QeZzhi/shark24" target="_blank" class="btn btn-repo">
+                Исходный код
+            </a>
+            
+            <!-- Кнопка на твой профиль -->
+            <a href="https://github.com/QeZzhi" target="_blank" class="btn btn-author">
+                Автор: QeZzhi
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
